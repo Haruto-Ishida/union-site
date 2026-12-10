@@ -1,0 +1,24 @@
+# main に push されたら、GitHub のサーバーでサイトを組み立てて Firebase に公開する
+# （石田さんの PC やターミナルは使わない）
+name: サイトを公開する
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}   # GitHub の画面から手で動かすこともできる
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # firebase.json の predeploy（python build.py）が英語ページも作る。DeepL の鍵は Secrets から渡す
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_GLOBAL_ACADEMIC_NETWORK_UNION }}
+          channelId: live
+          projectId: global-academic-network-union
+        env:
+          DEEPL_KEY: ${{ secrets.DEEPL_KEY }}
