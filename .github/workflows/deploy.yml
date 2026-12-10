@@ -13,6 +13,12 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      # 表紙画像（covers/NNN.jpg）がない投稿は、投稿データからカルーセルの1枚目を作る
+      - name: 表紙画像を作る
+        run: |
+          pip install --quiet playwright pillow
+          python -m playwright install --with-deps chromium
+          python make_covers.py
       # firebase.json の predeploy（python build.py）が英語ページも作る。DeepL の鍵は Secrets から渡す
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
