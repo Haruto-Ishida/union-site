@@ -1,0 +1,16 @@
+# 鍵（GitHub には上げない。GitHub では Secrets に入れる）
+.deepl_key
+*.key
+# Firebase の作業用
+.firebase/
+firebase-debug.log
+# Python の一時ファイル
+__pycache__/
+*.pyc
+# 公開用ページは build.py が毎回作るので上げない（画像・動画・データは上げる）
+public/*.html
+public/en/
+public/assets/
+public/posts/
+public/sitemap.xml
+public/robots.txt

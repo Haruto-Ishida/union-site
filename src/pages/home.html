@@ -1,0 +1,141 @@
+<!-- 1. 最初の画面 -->
+<section class="hero">
+  <!-- 背景の動画：画面の幅に合わせて video/hero-1080.mp4（パソコン）か video/hero-720.mp4（スマホ）を読み込み、トップの最初の画面が見えている間だけループ再生する -->
+  <div class="hero-bg" aria-hidden="true">
+    <img class="hero-media hero-poster" src="video/hero-poster-1600.webp" srcset="video/hero-poster-800.webp 800w, video/hero-poster-1600.webp 1600w" sizes="100vw" alt="夕日に照らされる東京スカイツリーと東京の街並み" width="1600" height="900" fetchpriority="high" decoding="async">
+    <video class="hero-media" id="hero-video" muted playsinline preload="none"></video>
+  </div>
+  <button class="hero-pause" id="hero-pause" type="button" aria-label="背景の動画を止める" hidden>
+    <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+  </button>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="place">横浜・六角橋　UNION 国際ターミナル</p>
+      <h1><span><span class="ib">世界の学生</span><span class="ib">支部を、</span></span><span>学内に。</span></h1>
+      <p class="hero-text">UNIONは、大学や学部をこえて学び合う学生コミュニティです。勉強会や発表会、チームでの挑戦を重ねながら、国際学会や学生団体の学生支部づくりを推進しています。神奈川大学から始まり、ほかの大学の学生も参加できます。</p>
+      <p class="hero-note">参加フォームを送ると、Discordの招待リンクが届きます。</p>
+      <div class="hero-cta">
+        <a class="btn" href="https://forms.gle/p7MN5a4hB39Fc6UH7" target="_blank" rel="noopener">参加フォームに進む<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M18 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr">（新しいタブで開きます）</span></a>
+        <a class="textlink" href="#arrivals">到着案内を見る</a>
+      </div>
+      <p class="fiction">このターミナルは架空の場所です。学会は空路で、学生団体は航路で、世界から神奈川大学に着く見立てにしています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 到着案内 -->
+<section class="sec" id="board" aria-labelledby="board-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="board-h">到着案内</h2>
+      <p class="lead">紹介を予定している団体の一覧です。SNSで紹介すると学会は「搭乗中」、学生団体は「乗船中」になり、学生支部ができると「到着」です。乗り場は分野ごとに分けています。</p>
+    </div>
+    <dl class="tally" id="tally">
+      <div><dt>案内中</dt><dd><span data-count="{{N_TOTAL}}">{{N_TOTAL}}</span><small>便</small></dd></div>
+      <div><dt>紹介済み</dt><dd><span data-count="{{N_BOARDING}}">{{N_BOARDING}}</span><small>便</small></dd></div>
+      <div><dt>乗り場</dt><dd><span data-count="10">10</span><small>か所</small></dd></div>
+    </dl>
+    <ol class="stages" aria-label="状況の見かた">
+      <li><b><span class="wait">準備中</span></b><span>紹介の準備をしています</span></li>
+      <li><b class="pair"><span class="stamp static st-1 air">搭乗中</span><span class="stamp static st-1 sea">乗船中</span></b><span>SNSで紹介しています</span></li>
+      <li><b class="pair"><span class="stamp static st-2 air">出発</span><span class="stamp static st-2 sea">出航</span></b><span>支部に向けて動き出しました</span></li>
+      <li><b class="pair"><span class="stamp static st-3 air">飛行中</span><span class="stamp static st-3 sea">航行中</span></b><span>会員を集めています</span></li>
+      <li><b class="pair"><span class="stamp static st-4">到着</span></b><span>学生支部ができました</span></li>
+    </ol>
+    <p class="legend" style="margin:-14px 0 26px">青は空路（学会）、黄は航路（学生団体）です。地球に描いた線の色と同じです。</p>
+    <div class="filters" role="group" aria-label="案内の絞り込み">
+      <div class="seg" role="radiogroup" aria-label="種別">
+        <input type="radio" name="mode" id="m-all" value="all" checked><label for="m-all">すべて</label>
+        <input type="radio" name="mode" id="m-air" value="air"><label for="m-air"><svg aria-hidden="true"><use href="#air"/></svg>空路（学会）</label>
+        <input type="radio" name="mode" id="m-sea" value="sea"><label for="m-sea"><svg aria-hidden="true"><use href="#sea"/></svg>航路（学生団体）</label>
+      </div>
+      <label class="field">乗り場（分野）
+        <select id="gate"><option value="all">すべての乗り場</option></select>
+      </label>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <div class="board-panel">
+      <table class="board seq" id="full">
+        <caption class="sr">紹介する団体の案内</caption>
+        <thead><tr><th scope="col">便名</th><th scope="col">種別</th><th scope="col">団体</th><th scope="col">出発地</th><th scope="col">乗り場</th><th scope="col" style="text-align:right">状況</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="more"><button class="btn btn-line" id="more" type="button"></button></div>
+    <p class="legend">出発地は各団体の本部がある国や都市です。「—」は調査中です。紹介文は、投稿前に各団体の公式サイトで確かめています。</p>
+    <p style="margin-top:22px"><a class="btn btn-line" href="#arrivals">団体ごとの詳しい説明と航路を見る</a></p>
+  </div>
+</section>
+
+<!-- 3. 写真（横に流れ続ける帯）
+     写真を変えるときは、1組目（説明文あり）と2組目（説明文なし・同じ順番）の両方を書きかえる。
+     2組目は、途切れずにループさせるための複製。 -->
+<section class="gallery" aria-label="活動の写真">
+  <div class="marquee">
+    <ul class="marquee-track">
+      <li><img src="images/photos/01-800.webp" srcset="images/photos/01-800.webp 800w, images/photos/01-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="タイ・プーケット近くの、切り立った岩山に囲まれた青い入り江と小舟" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li><img src="images/photos/02-800.webp" srcset="images/photos/02-800.webp 800w, images/photos/02-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="イギリス・ロンドンのバッキンガム宮殿と、前に広がる庭園" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li><img src="images/photos/03-800.webp" srcset="images/photos/03-800.webp 800w, images/photos/03-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="カンボジアのアンコール・ワット。池に寺院とヤシの木が映っている" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li><img src="images/photos/04-800.webp" srcset="images/photos/04-800.webp 800w, images/photos/04-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="マレーシア・マラッカの赤い壁に描かれた、2人の武術家の壁画" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li><img src="images/photos/05-800.webp" srcset="images/photos/05-800.webp 800w, images/photos/05-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="マレーシアのバトゥ洞窟の階段から見下ろした、金色の像と街並み" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li><img src="images/photos/06-800.webp" srcset="images/photos/06-800.webp 800w, images/photos/06-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="京都大学の時計台と、その前に立つ大きなクスノキ" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li aria-hidden="true"><img src="images/photos/01-800.webp" srcset="images/photos/01-800.webp 800w, images/photos/01-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li aria-hidden="true"><img src="images/photos/02-800.webp" srcset="images/photos/02-800.webp 800w, images/photos/02-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li aria-hidden="true"><img src="images/photos/03-800.webp" srcset="images/photos/03-800.webp 800w, images/photos/03-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li aria-hidden="true"><img src="images/photos/04-800.webp" srcset="images/photos/04-800.webp 800w, images/photos/04-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li aria-hidden="true"><img src="images/photos/05-800.webp" srcset="images/photos/05-800.webp 800w, images/photos/05-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="" width="800" height="533" loading="lazy" decoding="async"></li>
+      <li aria-hidden="true"><img src="images/photos/06-800.webp" srcset="images/photos/06-800.webp 800w, images/photos/06-1500.webp 1500w" sizes="(min-width:900px) 510px, 330px" alt="" width="800" height="533" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 5. お知らせ -->
+<section class="sec" id="news" aria-labelledby="news-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="news-h">お知らせ</h2>
+      <p class="lead">団体紹介の投稿や、説明会の予定をお知らせします。</p>
+    </div>
+    <ul class="news">
+{{NEWS}}
+    </ul>
+  </div>
+</section>
+
+<!-- 6. SNSの更新 -->
+<section class="sec" id="sns" aria-labelledby="sns-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="sns-h">SNSの更新</h2>
+      <p class="lead">SNSに投稿した団体紹介です。画像を押すと、6枚の投稿をすべて見られます。</p>
+    </div>
+    <!-- 差し替え：各投稿のURL。画像は sns/番号.jpg（カルーセルの1枚目） -->
+    <ul class="posts" id="posts" tabindex="0" aria-label="最近の投稿。横にスクロールできます">
+{{SNS_POSTS}}
+    </ul>
+    <div class="posts-nav" id="posts-nav" hidden>
+      <button type="button" id="posts-prev" aria-label="前の投稿へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" id="posts-next" aria-label="次の投稿へ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- トップページだけのフッター：参加フォームへ -->
+<section class="final" id="join" aria-labelledby="join-h">
+  <div class="wrap final-grid">
+    <div>
+      <h2 id="join-h">まずは参加フォームから。</h2>
+      <p class="lead">フォームを送ると、Discordの招待リンクが届きます。{{NEXT_SENTENCE}}参加の流れは<a href="#faq" style="color:inherit" class="textlink">よくある質問</a>にまとめています。</p>
+    </div>
+    <div>
+      <a class="btn" href="https://forms.gle/p7MN5a4hB39Fc6UH7" target="_blank" rel="noopener">参加フォームに進む<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M18 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr">（新しいタブで開きます）</span></a>
+      <!-- 差し替え：各SNSのURL -->
+      <ul class="sns" aria-label="SNS">
+        <li><a href="{{SNS_INSTAGRAM}}" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="{{SNS_X}}" target="_blank" rel="noopener">X</a></li>
+        <li><a href="{{SNS_CONNPASS}}" target="_blank" rel="noopener">connpass</a></li>
+      </ul>
+    </div>
+  </div>
+</section>

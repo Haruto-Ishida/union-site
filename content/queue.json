@@ -1,0 +1,584 @@
+{
+ "_説明": "紹介する団体の一覧。並び順は Discord の紹介キュー（discord-queue.md）と同じ。gate は乗り場（1=国際学生団体→航路、それ以外=空路）。新しい団体は最後に足す。link は公式サイト（日本支部があれば日本支部）。",
+ "gates": [
+  "国際学生団体",
+  "数理・情報・システム",
+  "理学・材料",
+  "工学",
+  "生命・環境",
+  "人文・メディア",
+  "法学・政治・地理・観光",
+  "経済・経営",
+  "人間科学・情報行動",
+  "全分野横断"
+ ],
+ "chapters": [
+  {
+   "n": 0,
+   "name": "IEEE",
+   "gate": 4,
+   "link": "https://www.ieee.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 1,
+   "name": "GDG on Campus",
+   "gate": 1,
+   "link": "https://gdg.community.dev/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 2,
+   "name": "SIAM",
+   "gate": 2,
+   "link": "https://www.siam.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 3,
+   "name": "Optica",
+   "gate": 3,
+   "link": "https://www.optica.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 4,
+   "name": "AIESEC",
+   "gate": 1,
+   "link": "https://aiesec.jp/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 5,
+   "name": "ASME",
+   "gate": 4,
+   "link": "https://www.asme.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 6,
+   "name": "ISCB",
+   "gate": 5,
+   "link": "https://www.iscb.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 7,
+   "name": "IAESTE",
+   "gate": 1,
+   "link": "https://www.iaeste.or.jp/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 8,
+   "name": "MAP",
+   "gate": 6,
+   "link": "https://www.mapforthegap.com/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 9,
+   "name": "ILSA",
+   "gate": 7,
+   "link": "https://www.ilsa.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 10,
+   "name": "IAEE",
+   "gate": 8,
+   "link": "https://www.iaee.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 11,
+   "name": "Claude Builder Club",
+   "gate": 1,
+   "link": "https://claude.com/ja/programs/campus",
+   "link_kind": "本部（日本語）"
+  },
+  {
+   "n": 12,
+   "name": "SPIE",
+   "gate": 3,
+   "link": "https://spie.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 13,
+   "name": "180 Degrees Consulting",
+   "gate": 1,
+   "link": "https://www.180dc.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 14,
+   "name": "ACM",
+   "gate": 2,
+   "link": "https://www.acm.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 15,
+   "name": "Hult Prize OnCampus",
+   "gate": 1,
+   "link": "https://www.hultprize.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 16,
+   "name": "AIAA",
+   "gate": 4,
+   "link": "https://www.aiaa.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 17,
+   "name": "ASM（米国微生物学会）",
+   "gate": 5,
+   "link": "https://asm.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 18,
+   "name": "Biophysical Society",
+   "gate": 3,
+   "link": "https://www.biophysics.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 19,
+   "name": "Enactus",
+   "gate": 1,
+   "link": "https://enactus.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 20,
+   "name": "AAAI",
+   "gate": 2,
+   "link": "https://aaai.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 21,
+   "name": "ASIS&T",
+   "gate": 9,
+   "link": "https://www.asist.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 22,
+   "name": "SEDS",
+   "gate": 3,
+   "link": "https://seds.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 23,
+   "name": "oikos International",
+   "gate": 1,
+   "link": "https://oikos-international.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 24,
+   "name": "AES",
+   "gate": 6,
+   "link": "https://www.aes.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 25,
+   "name": "ALSA",
+   "gate": 7,
+   "link": "https://www.alsainternational.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 26,
+   "name": "INET YSI",
+   "gate": 8,
+   "link": "https://www.ineteconomics.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 27,
+   "name": "TEDx（大学）",
+   "gate": 10,
+   "link": "https://www.ted.com/tedx/before-you-apply/event-types/university",
+   "link_kind": "本部"
+  },
+  {
+   "n": 28,
+   "name": "SAE International",
+   "gate": 4,
+   "link": "https://www.sae.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 29,
+   "name": "BSA",
+   "gate": 5,
+   "link": "https://www.botany.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 30,
+   "name": "Rotaract",
+   "gate": 1,
+   "link": "https://www.rotary.org/ja",
+   "link_kind": "本部（日本語）"
+  },
+  {
+   "n": 31,
+   "name": "IAPS",
+   "gate": 3,
+   "link": "https://www.iaps.info/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 32,
+   "name": "OWASP",
+   "gate": 2,
+   "link": "https://owasp.org/www-chapter-japan/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 33,
+   "name": "Habitat for Humanity",
+   "gate": 1,
+   "link": "https://www.habitatjp.org/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 34,
+   "name": "ACS",
+   "gate": 3,
+   "link": "https://www.acs.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 35,
+   "name": "UNICEF Campus Initiative",
+   "gate": 1,
+   "link": "https://www.unicef.or.jp/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 36,
+   "name": "CIB",
+   "gate": 4,
+   "link": "https://cibworld.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 37,
+   "name": "SCB",
+   "gate": 5,
+   "link": "https://conbio.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 38,
+   "name": "ISACA",
+   "gate": 2,
+   "link": "https://www.isaca.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 39,
+   "name": "大学ユニセフサークル",
+   "gate": 1,
+   "link": "https://www.unicef.or.jp/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 40,
+   "name": "ECS",
+   "gate": 3,
+   "link": "https://www.electrochem.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 41,
+   "name": "ASA",
+   "gate": 6,
+   "link": "https://acousticalsociety.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 42,
+   "name": "IAPSS",
+   "gate": 7,
+   "link": "https://iapss.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 43,
+   "name": "Rethinking Economics",
+   "gate": 8,
+   "link": "https://www.rethinkeconomics.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 44,
+   "name": "Sigma Xi",
+   "gate": 10,
+   "link": "https://www.sigmaxi.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 45,
+   "name": "Amnesty International 学生グループ",
+   "gate": 1,
+   "link": "https://www.amnesty.or.jp/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 46,
+   "name": "AIS",
+   "gate": 2,
+   "link": "https://aisnet.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 47,
+   "name": "ACI",
+   "gate": 4,
+   "link": "https://www.concrete.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 48,
+   "name": "SWS",
+   "gate": 5,
+   "link": "https://www.sws.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 49,
+   "name": "大学赤十字奉仕団",
+   "gate": 1,
+   "link": "https://www.jrc.or.jp/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 50,
+   "name": "MRS",
+   "gate": 3,
+   "link": "https://www.mrs.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 51,
+   "name": "SDSN Youth",
+   "gate": 1,
+   "link": "https://sdsnyouth.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 52,
+   "name": "INFORMS",
+   "gate": 2,
+   "link": "https://www.informs.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 53,
+   "name": "ACerS",
+   "gate": 3,
+   "link": "https://ceramics.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 54,
+   "name": "Microsoft Learn Student Ambassadors",
+   "gate": 1,
+   "link": "https://studentambassadors.microsoft.com/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 55,
+   "name": "ASHRAE",
+   "gate": 4,
+   "link": "https://www.ashrae.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 56,
+   "name": "BMES",
+   "gate": 5,
+   "link": "https://www.bmes.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 57,
+   "name": "ACM SIGGRAPH",
+   "gate": 6,
+   "link": "https://www.siggraph.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 58,
+   "name": "PATA",
+   "gate": 7,
+   "link": "https://www.pata.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 59,
+   "name": "ASCM",
+   "gate": 8,
+   "link": "https://www.ascm.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 60,
+   "name": "AWS Cloud Clubs",
+   "gate": 1,
+   "link": "https://builder.aws.com/cloud-clubs",
+   "link_kind": "本部"
+  },
+  {
+   "n": 61,
+   "name": "ASM International",
+   "gate": 3,
+   "link": "https://www.asminternational.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 62,
+   "name": "IISE",
+   "gate": 2,
+   "link": "https://www.iise.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 63,
+   "name": "HFES",
+   "gate": 9,
+   "link": "https://www.hfes.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 64,
+   "name": "GitHub Campus Experts",
+   "gate": 1,
+   "link": "https://education.github.com/experts",
+   "link_kind": "本部"
+  },
+  {
+   "n": 65,
+   "name": "TMS",
+   "gate": 3,
+   "link": "https://www.tms.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 66,
+   "name": "SAMPE",
+   "gate": 4,
+   "link": "https://www.sampe.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 67,
+   "name": "CRS",
+   "gate": 5,
+   "link": "https://www.controlledreleasesociety.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 68,
+   "name": "Mozilla Campus Clubs",
+   "gate": 1,
+   "link": "https://www.mozilla.org/en-US/contribute/universityambassadors/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 69,
+   "name": "System Dynamics Society",
+   "gate": 2,
+   "link": "https://systemdynamics.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 70,
+   "name": "模擬国連",
+   "gate": 1,
+   "link": "https://jmun.org/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 71,
+   "name": "AIST",
+   "gate": 3,
+   "link": "https://www.aist.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 72,
+   "name": "SMPTE",
+   "gate": 6,
+   "link": "https://www.smpte.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 73,
+   "name": "YouthMappers",
+   "gate": 7,
+   "link": "https://www.youthmappers.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 74,
+   "name": "PMI",
+   "gate": 8,
+   "link": "https://www.pmi-japan.org/",
+   "link_kind": "日本支部"
+  },
+  {
+   "n": 75,
+   "name": "Toastmasters",
+   "gate": 1,
+   "link": "https://www.toastmasters.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 76,
+   "name": "SWE",
+   "gate": 4,
+   "link": "https://swe.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 77,
+   "name": "TERMIS",
+   "gate": 5,
+   "link": "https://www.termis.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 78,
+   "name": "INCOSE",
+   "gate": 2,
+   "link": "https://www.incose.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 79,
+   "name": "AVS",
+   "gate": 3,
+   "link": "https://www.avs.org/",
+   "link_kind": "本部"
+  },
+  {
+   "n": 80,
+   "name": "大学英語ディベート（WUDC）",
+   "gate": 1,
+   "link": "https://jpdu.notion.site/JPDU-Official-Notion-Page-296cbcdf47ac4aeb97542c493687fc0d",
+   "link_kind": "日本支部"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+  "number": 1,
+  "field": "国際学生団体・テック",
+  "short_name": "GDG on Campus",
+  "name_size": 128,
+  "full_name": "Google Developer Groups on Campus（旧 Google Developer Student Clubs）",
+  "catch": "Googleが支える、\n大学の開発者コミュニティ",
+  "about": "Googleが支援する、大学ごとの学生デベロッパーコミュニティです。以前は「GDSC」という名前でした。世界中の大学に支部があり、学生のリーダーと運営メンバーが、勉強会やハッカソンを企画しています。",
+  "facts": [
+    [
+      "支援",
+      "Google"
+    ],
+    [
+      "旧名",
+      "GDSC"
+    ],
+    [
+      "日本の支部",
+      "早稲田など"
+    ]
+  ],
+  "activities": [
+    [
+      "技術の勉強会",
+      "AIやFirebase、Google Cloudなどを学ぶ勉強会やハンズオン"
+    ],
+    [
+      "ハッカソン",
+      "チームでアイデアを形にする、短期間の開発イベント"
+    ],
+    [
+      "チーム開発",
+      "身近な課題を解決するアプリやサービスをつくる"
+    ],
+    [
+      "世界とつながる",
+      "他大学の支部や、地域のGDGとの交流"
+    ]
+  ],
+  "highlights": [
+    {
+      "title": "DevFestハッカソン",
+      "when": "2026年11月",
+      "desc": "GDGoC Japan主催。Google CloudとGeminiで6日間開発し、優勝チームはDevFest Tokyoで発表。"
+    },
+    {
+      "title": "Solution Challenge",
+      "when": "年1回",
+      "desc": "AIとGoogleの技術で、社会課題を解決するアプリをつくる学生向けコンテスト。"
+    },
+    {
+      "title": "Google I/O Extended",
+      "when": "毎年I/O後",
+      "desc": "Googleの開発者会議「I/O」で発表された内容を、各地で共有・体験するイベント。"
+    }
+  ],
+  "requirements": [
+    "リーダー（Organizer）は学生が応募する",
+    "Googleの選考がある（動画や試作品の課題など）",
+    "教員の推薦が必要",
+    "日本では例年4〜6月ごろに応募を受け付け"
+  ],
+  "for_you": [
+    "プログラミングやAIを仲間と学びたい",
+    "ハッカソンに挑戦してみたい",
+    "自分のアイデアをアプリにしたい",
+    "初心者だけど、IT分野に興味がある"
+  ],
+  "union_line": "UNIONは、学部や分野を問わず学び合う学内コミュニティです。国際学会や学術団体の学生支部づくりを、学内で推進しています。",
+  "source_note": "Google for Developers、gdg.community.dev、DevFest GDGoC Japan Hackathon 2026公式サイト",
+  "site": {
+    "from": "マウンテンビュー",
+    "posted": "2026-11-04",
+    "instagram": "https://www.instagram.com/p/DfT1IWpGCFh/"
+  }
+}

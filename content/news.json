@@ -1,0 +1,5 @@
+{
+ "_説明": "団体紹介以外のお知らせ（説明会、イベントなど）。団体紹介のお知らせは post の site.posted から自動でつくられるので、ここには書かなくてよい。新しいものを足すときは items に追加する。url は空でもよい。",
+ "_例": {"date": "2026-12-01", "title": "UNION Study 第1回を開きます", "url": "https://ku-union-gan.connpass.com/"},
+ "items": []
+}

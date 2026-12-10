@@ -1,0 +1,21 @@
+  <header class="page-hd"><div class="wrap">
+    <p class="crumb"><a href="#home">トップ</a>　／　お問い合わせ</p>
+    <h1>お問い合わせ</h1>
+    <p class="lead">学生の方は、Discordで聞いてもらうのがいちばん早いです。教員の方や学会の関係者の方は、こちらからどうぞ。</p>
+  </div></header>
+  <div class="wrap page-body">
+    <form id="form" novalidate>
+      <div class="f2">
+        <div class="f"><label for="f-name">お名前</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="f-aff">ご所属 <span class="hint">（学部・学科など）</span></label><input id="f-aff" name="affiliation" autocomplete="organization"></div>
+      </div>
+      <div class="f"><label for="f-mail">メールアドレス</label><input id="f-mail" name="email" type="email" autocomplete="email" required aria-describedby="f-mail-err"><p class="hint" id="f-mail-err"></p></div>
+      <div class="f"><label for="f-topic">ご用件</label>
+        <select id="f-topic" name="topic"><option>顧問について（教員の方）</option><option>紹介している団体について</option><option>参加について</option><option>その他</option></select></div>
+      <div class="f"><label for="f-msg">内容</label><textarea id="f-msg" name="message" required></textarea></div>
+      <div class="sr" aria-hidden="true"><label>この欄は空のままにしてください<input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <div><button class="btn" type="submit">送信する</button></div>
+      <p class="status" id="form-status" role="status"></p>
+      <p class="form-note">いただいた情報は、お返事のためだけに使います。送信には、メールを届けるためのサービス FormSubmit を使っています。</p>
+    </form>
+  </div>

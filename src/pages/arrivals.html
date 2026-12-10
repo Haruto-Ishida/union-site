@@ -1,0 +1,40 @@
+  <header class="page-hd"><div class="wrap">
+    <p class="crumb"><a href="#home">トップ</a>　／　到着案内</p>
+    <h1>到着案内</h1>
+    <p class="lead">団体を選ぶと、詳しい説明といまの進み具合が開き、地球の上にその団体の航路が出ます。</p>
+  </div></header>
+  <div class="wrap arr-grid">
+    <div class="globe-col">
+      <!-- 地球：js/globe.js（UNIONで作ったコードを組み込み） -->
+      <div class="globe" id="globe" role="img" aria-label="世界の都市から神奈川大学へ向かう空路と航路を描いた、回せる地球"></div>
+      <p class="globe-note">ドラッグで地球を回せます。</p>
+    </div>
+    <div class="list-col">
+      <details class="fold">
+        <summary>状況の見かた（準備中から到着まで）</summary>
+        <div class="fold-body">
+    <ol class="stages">
+      <li><b><span class="wait">準備中</span></b><span>紹介の準備をしています</span></li>
+      <li><b class="pair"><span class="stamp static st-1 air">搭乗中</span><span class="stamp static st-1 sea">乗船中</span></b><span>SNSで紹介しています</span></li>
+      <li><b class="pair"><span class="stamp static st-2 air">出発</span><span class="stamp static st-2 sea">出航</span></b><span>支部に向けて動き出しました</span></li>
+      <li><b class="pair"><span class="stamp static st-3 air">飛行中</span><span class="stamp static st-3 sea">航行中</span></b><span>会員を集めています</span></li>
+      <li><b class="pair"><span class="stamp static st-4">到着</span></b><span>学生支部ができました</span></li>
+    </ol>
+    <p class="legend" style="margin:0">青は空路（学会）、黄は航路（学生団体）です。地球に描いた線の色と同じです。</p>
+        </div>
+      </details>
+      <details class="fold">
+        <summary>検索・絞り込み・並び替え</summary>
+        <div class="fold-body">
+      <div class="arr-tools" role="search">
+        <label class="search">団体名で探す<input type="search" id="q" placeholder="例：SIAM、機械" autocomplete="off"></label>
+        <label>種別<select id="a-mode"><option value="all">すべて</option><option value="air">空路（学会）</option><option value="sea">航路（学生団体）</option></select></label>
+        <label>状況<select id="a-stage"><option value="all">すべて</option><option value="0">準備中</option><option value="1">搭乗中・乗船中</option><option value="2">出発・出航</option><option value="3">飛行中・航行中</option><option value="4">到着</option></select></label>
+        <label>並び順<select id="a-sort"><option value="no">便名順</option><option value="stage">進んでいる順</option><option value="name">名前順</option></select></label>
+      </div>
+        </div>
+      </details>
+      <p class="count" id="a-count" aria-live="polite" style="margin:0 0 10px"></p>
+      <ul class="acc" id="acc"><li class="empty">読み込み中です。</li></ul>
+    </div>
+  </div>

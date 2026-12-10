@@ -1,0 +1,14 @@
+{
+ "_説明": "サイト全体で使う設定。お知らせの帯の文やリンクはここで変える。",
+ "join_form": "https://forms.gle/p7MN5a4hB39Fc6UH7",
+ "ticker": {
+  "text": "【新着情報】 UNIONメンバー＆IEEE学生支部メンバー募集中‼",
+  "url": "https://forms.gle/p7MN5a4hB39Fc6UH7"
+ },
+ "sns": {
+  "instagram": "https://www.instagram.com/gan_union.ku/",
+  "x": "https://x.com/GAN_UNION_ku",
+  "connpass": "https://ku-union-gan.connpass.com/"
+ },
+ "posting_days": "月・木"
+}
