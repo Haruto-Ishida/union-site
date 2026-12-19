@@ -1,0 +1,77 @@
+{
+ "number": 11,
+ "field": "国際学生団体",
+ "short_name": "Builder Club",
+ "name_size": 130,
+ "full_name": "Claude Builder Club（Anthropicの学生AIクラブ）",
+ "catch": "AIでつくる仲間を、\nキャンパスに。",
+ "about": "Claude Builder Clubは、AI企業Anthropic（本拠アメリカ）の学生向け「Claude Campus Program」の学部生向けプログラムです。選ばれた学生リーダーがAnthropicと協力し、学内にAIビルダー（AIで何かを作る人）のクラブをつくります。",
+ "facts": [
+  [
+   "運営元",
+   "米国企業"
+  ],
+  [
+   "開始",
+   "2025年"
+  ],
+  [
+   "対象",
+   "学部生"
+  ]
+ ],
+ "activities": [
+  [
+   "AIワークショップ",
+   "ゲスト講師を招き、技術系・非技術系の両方の勉強会を開けます。"
+  ],
+  [
+   "ハッカソン",
+   "学生ビルダー向けに、短期間で作品を作るハッカソンを開けます。"
+  ],
+  [
+   "デモナイト",
+   "Claudeで作ったアプリやエージェントを発表し合うイベントです。"
+  ],
+  [
+   "リソース共有",
+   "APIクレジットや最新情報・ヒントをメンバーに共有できます。"
+  ]
+ ],
+ "highlights": [
+  {
+   "title": "Anthropic講師の講座",
+   "when": "随時",
+   "desc": "Claudeを開発するAnthropicのゲストスピーカーを招いてワークショップを開けます。"
+  },
+  {
+   "title": "Claudeで作るハッカソン",
+   "when": "学期中",
+   "desc": "Claudeを使ってアプリやエージェント（自動で動くAI）を作り、デモナイトで発表。"
+  },
+  {
+   "title": "Claude Campus",
+   "when": "9月ごろ募集",
+   "desc": "学部生向けのBuilder Clubのほか、大学院生・博士向けのプログラムもあります。"
+  }
+ ],
+ "requirements": [
+  "学部生で、18歳以上であること",
+  "在学する国で働く資格があること",
+  "AIとClaudeをある程度使えること",
+  "リーダーに応募し選考に通る（応募・参加は無料）"
+ ],
+ "for_you": [
+  "AIでアプリを作ってみたい人",
+  "文系でもAIを使いこなしたい人",
+  "ハッカソンに出てみたい人",
+  "イベントの企画が好きな人"
+ ],
+ "union_line": "UNIONは、学部や分野を問わず学び合う学内コミュニティです。国際学会や学術団体の学生支部づくりを、学内で推進しています。",
+ "source_note": "Claude公式（Claude Campus Program）、Anthropic公式ニュース",
+ "site": {
+  "from": "サンフランシスコ",
+  "posted": "2026-12-07",
+  "instagram": "https://www.instagram.com/p/DgrbEt7kSn1/"
+ }
+}
