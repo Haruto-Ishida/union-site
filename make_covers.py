@@ -49,7 +49,8 @@ for p in sorted(glob.glob(os.path.join(HERE, "content", "posts", "post-*.json"))
     n = os.path.basename(p)[5:8]
     out = os.path.join(HERE, "content", "posts", "covers", f"{n}.jpg")
     d = json.load(open(p, encoding="utf-8"))
-    if not os.path.exists(out) and d.get("short_name"):
+    # 表紙に必要な項目がそろっている投稿だけ作る（IEEE の post-000 などは対象外）
+    if not os.path.exists(out) and all(d.get(k) for k in ("number", "field", "short_name", "full_name", "catch")):
         todo.append((d, out))
 if todo:
     with sync_playwright() as pw:
